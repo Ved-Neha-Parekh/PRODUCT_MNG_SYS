@@ -4,7 +4,7 @@ A full-stack web application built with Node.js, Express, and MongoDB to manage 
 
 ### 🎯 1. Goal
 
-We built an **Inventory / Product Management System** where a shop owner can:
+I built an **Inventory / Product Management System** where a shop owner can:
 
 - Add products
 - Edit products
