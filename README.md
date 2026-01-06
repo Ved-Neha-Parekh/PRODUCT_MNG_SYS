@@ -75,6 +75,19 @@ I did not implement these (to keep project simple):
 
 ---
 
+## 🔑 Demo User Login Credentials
+
+These credentials are for testing and demo purposes.
+
+### 👤 User Account
+
+```
+Email: user@gmail.com
+Password: 123
+```
+
+You can use this account to log in and test the system.
+
 ## 👤 Developed By
 
 **[Ved]**  
