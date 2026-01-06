@@ -1,0 +1,65 @@
+<%- include('../partials/header') %>
+    <div id="wrapper">
+            <div id="content-wrapper" class="d-flex flex-column">
+                <div id="content">
+
+                    <div class="container-fluid">
+                        <h1 class="h3 mb-4 text-gray-800">Edit Product</h1>
+
+                        <div class="card shadow mb-4">
+                            <div class="card-body">
+                                <form action="" method="POST">
+
+                                    <div class="form-row">
+                                        <div class="form-group col-md-6">
+                                            <label>Product Name</label>
+                                            <input type="text" class="form-control" name="name"
+                                                value="<%= product.name %>" required>
+                                        </div>
+                                        <div class="form-group col-md-6">
+                                            <label>SKU</label>
+                                            <input type="text" class="form-control" name="sku"
+                                                value="<%= product.sku %>" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-row">
+                                        <div class="form-group col-md-4">
+                                            <label>Price</label>
+                                            <input type="number" class="form-control" name="price"
+                                                value="<%= product.price %>" required>
+                                        </div>
+                                        <div class="form-group col-md-4">
+                                            <label>Stock</label>
+                                            <input type="number" class="form-control" name="stock"
+                                                value="<%= product.stock %>" required>
+                                        </div>
+                                        <div class="form-group col-md-4">
+                                            <label>Category</label>
+                                            <select name="category" class="form-control">
+                                                <option value="Electronics" <%=product.category=='Electronics'
+                                                    ? 'selected' : '' %>>Electronics</option>
+                                                <option value="Clothing" <%=product.category=='Clothing' ? 'selected'
+                                                    : '' %>>Clothing</option>
+                                                <option value="Home" <%=product.category=='Home' ? 'selected' : '' %>
+                                                    >Home</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label>Description</label>
+                                        <textarea class="form-control" name="description"
+                                            rows="3"><%= product.description %></textarea>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-warning">Update Product</button>
+                                    <a href="/" class="btn btn-secondary">Cancel</a>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <%- include('../partials/footer') %>
